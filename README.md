@@ -1,16 +1,100 @@
-## Hi there 👋
+# Mateus de Paula Souza
 
-<!--
-**MateusSouza48/MateusSouza48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineering Undergraduate at the University of São Paulo (USP)**
 
-Here are some ideas to get you started:
+AI · Computer Vision · Robotics · Medical Imaging
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I am an Electrical Engineering undergraduate at the **São Carlos School of Engineering (EESC-USP)**, University of São Paulo, Brazil.
+
+My interests lie at the intersection of engineering, artificial intelligence, and computational methods, particularly:
+
+- Artificial Intelligence and Machine Learning
+- Computer Vision and Image Processing
+- Robotics and Autonomous Systems
+- Medical Image Analysis
+- Embedded Systems and Automation
+
+I enjoy developing practical engineering solutions, exploring new technologies, and applying computational methods to real-world problems.
+
+---
+
+## Academic & Research Experience
+
+**University of São Paulo (USP)**  
+B.Sc. in Electrical Engineering — EESC-USP
+
+**SEMEAR — Aerial Robotics Group (NRA)**  
+Member of the Aerial Robotics Group, participating in robotics development and simulation projects involving ROS, Gazebo, and computer vision.
+
+**Undergraduate Research — Artificial Intelligence for Medical Imaging**  
+Research focused on AI-based medical image analysis, particularly mammography, using publicly available datasets and computer vision techniques.
+
+**Stanford Code in Place — Section Leader**  
+Volunteer Section Leader for Stanford University's Code in Place program, supporting students in learning programming through Python.
+
+---
+
+## Featured Projects
+
+### [Autonomous Hovercraft — ROS & Gazebo](https://github.com/MateusSouza48/autonomous-hovercraft)
+
+An autonomous hovercraft simulation project integrating robotics, computer vision, and object detection.
+
+**Technologies:** ROS Noetic · Gazebo · Python · OpenCV · YOLO · PyTorch
+
+Key components:
+- Camera-based object detection and tracking.
+- HSV color segmentation and YOLO-based perception.
+- Independent lift, propulsion, and steering control.
+- ROS communication and Gazebo simulation integration.
+
+### PB Hover
+
+A robotics training project involving hovercraft simulation and computer vision.
+
+**Technologies:** ROS · Gazebo · Python · OpenCV
+
+Exploration of visual perception and autonomous control in a simulated robotic platform.
+
+### Medical Image Analysis
+
+Undergraduate research exploring artificial intelligence methods for medical image analysis, with a particular focus on mammography.
+
+**Areas:** Computer Vision · Deep Learning · Medical Imaging · Python
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, C/C++ |
+| Computer Vision | OpenCV, Image Processing |
+| Artificial Intelligence | Machine Learning, Deep Learning, YOLO, PyTorch |
+| Robotics | ROS Noetic, Gazebo |
+| Development Tools | Git, GitHub, Linux |
+| Scientific Computing | NumPy, Jupyter Notebook |
+
+---
+
+## Education & Professional Development
+
+- **B.Sc. in Electrical Engineering** — University of São Paulo (EESC-USP)
+- **CS50's Introduction to Computer Science** — Harvard University
+- **CS50's Introduction to Programming with Python** — Harvard University
+- **Stanford Code in Place** — Section Leader
+
+---
+
+## Connect with Me
+
+- **LinkedIn:** [mateuss-souza](https://www.linkedin.com/in/mateuss-souza/)
+- **GitHub:** [@MateusSouza48](https://github.com/MateusSouza48)
+
+---
+
+*Interested in the intersection of electrical engineering, artificial intelligence, computer vision, and robotics.*
