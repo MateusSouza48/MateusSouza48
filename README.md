@@ -52,13 +52,29 @@ Key components:
 - Independent lift, propulsion, and steering control.
 - ROS communication and Gazebo simulation integration.
 
-### PB Hover
+### [Machine Learning Specialization — Study Notes & Implementations](https://github.com/MateusSouza48/Machine-Learning-Specialization)
 
-A robotics training project involving hovercraft simulation and computer vision.
+A structured technical portfolio combining from-scratch Python implementations, mathematical foundations, and custom data visualizations following the DeepLearning.AI & Stanford Online Machine Learning Specialization.
 
-**Technologies:** ROS · Gazebo · Python · OpenCV
+**Technologies:** Python · NumPy · Matplotlib · Scikit-learn · LaTeX
 
-Exploration of visual perception and autonomous control in a simulated robotic platform.
+Key components:
+- From-scratch NumPy implementations of core ML algorithms (univariate and multiple linear regression, batch gradient descent, and Z-score normalization).
+- Vectorized numerical computation, feature scaling, feature engineering, and polynomial regression experiments.
+- Custom Matplotlib visualizations for cost functions, contour trajectories, convergence analysis, and learning rate diagnostics.
+- Modular course-by-course study documentation with mathematical derivations and formula cheat sheets.
+
+### [PB Hover — Vision-Based Autonomous Hovercraft Simulation](https://github.com/MateusSouza48/pb_hover)
+
+A robotics training project developed within SEMEAR's Aerial Robotics Group (NRA) at USP São Carlos, focused on vision-based autonomous target tracking in a simulated environment.
+
+**Technologies:** ROS Noetic · Gazebo · Python · OpenCV · Docker
+
+Key components:
+- Color-based target segmentation and image-coordinate error/area estimation (`visao_node.py`).
+- Autonomous motion control via `/cmd_vel` commands (`control_node.py`).
+- Four-state navigation state machine (*Searching*, *Aligning*, *Tracking*, and *Stopped*) with automatic target re-acquisition.
+- Complete Gazebo simulation package with Xacro/URDF modeling, custom worlds, and Docker-based ROS execution.
 
 ### Medical Image Analysis
 
@@ -76,14 +92,15 @@ Undergraduate research exploring artificial intelligence methods for medical ima
 | Computer Vision | OpenCV, Image Processing |
 | Artificial Intelligence | Machine Learning, Deep Learning, YOLO, PyTorch |
 | Robotics | ROS Noetic, Gazebo |
-| Development Tools | Git, GitHub, Linux |
-| Scientific Computing | NumPy, Jupyter Notebook |
+| Development Tools | Git, GitHub, Docker, Linux |
+| Scientific Computing | NumPy, Matplotlib, Jupyter Notebook |
 
 ---
 
 ## Education & Professional Development
 
 - **B.Sc. in Electrical Engineering** — University of São Paulo (EESC-USP)
+- **Machine Learning Specialization** *(In Progress)* — DeepLearning.AI & Stanford Online
 - **CS50's Introduction to Computer Science** — Harvard University
 - **CS50's Introduction to Programming with Python** — Harvard University
 - **Stanford Code in Place** — Section Leader
