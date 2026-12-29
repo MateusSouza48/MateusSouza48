@@ -76,6 +76,18 @@ Key components:
 - Four-state navigation state machine (*Searching*, *Aligning*, *Tracking*, and *Stopped*) with automatic target re-acquisition.
 - Complete Gazebo simulation package with Xacro/URDF modeling, custom worlds, and Docker-based ROS execution.
 
+### [Maze Search Comparator — AI Graph-Search Visualizer & Benchmark](https://github.com/MateusSouza48/maze-search-comparator)
+
+A Python tool for visually comparing and benchmarking classical uninformed and informed graph-search algorithms on text-based mazes, inspired by Harvard's CS50AI.
+
+**Technologies:** Python · Pillow · Graph Search · Heuristics
+
+Key components:
+- Implementations of Depth-First Search (DFS), Breadth-First Search (BFS), Greedy Best-First Search (GBFS), and A\* Search sharing a unified graph-search loop.
+- Manhattan distance heuristic with frontier cost updates to guarantee A\* optimality on uniform-cost grids.
+- Automated 100-run median runtime benchmarking alongside solution step counts and explored-state metrics.
+- Step-by-step animated GIF and static PNG visualization via Pillow for exploration and path analysis.
+
 ### Medical Image Analysis
 
 Undergraduate research exploring artificial intelligence methods for medical image analysis, with a particular focus on mammography.
